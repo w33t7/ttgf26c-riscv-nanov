@@ -6,7 +6,16 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = \
+	tt_um_w33t7_nanov.v \
+	nanoV/alu.v \
+	nanoV/core.v \
+	nanoV/cpu.v \
+	nanoV/multiply.v \
+	nanoV/register.v \
+	nanoV/shift.v \
+	nanoV/uart/uart_rx.v \
+	nanoV/uart/uart_tx.v
 
 ifneq ($(GATES),yes)
 
