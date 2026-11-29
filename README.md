@@ -40,3 +40,13 @@ The GitHub action will automatically build the ASIC files using [LibreLane](http
   - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
   - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
   - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+
+## Credits & Acknowledgments
+
+This project is a port/migration to **Tiny Tapeout GF180nm (TTGF26c)** based on the original **nanoV** RISC-V (RV32E) bit-serial processor designed by **Michael Bell** for Tiny Tapeout 04.
+
+* Original core repository: [MichaelBell/nanoV](https://github.com/MichaelBell/nanoV)
+* Original TT04 submission: [MichaelBell/tt04-nanoV](https://github.com/MichaelBell/tt04-nanoV)
+* SDK for software testing: [MichaelBell/nanoV-sdk](https://github.com/MichaelBell/nanoV-sdk)
+
+All credit for the RTL architecture and original design belongs to Michael Bell. This repository preserves the original **Apache-2.0 License** and is used for educational purposes to learn and validate the RTL-to-GDS ASIC fabrication flow on the `gf180mcuD` PDK.
